@@ -1,0 +1,79 @@
+.pcNav{flex-wrap:wrap}
+.pc>section,.pc>aside,.pcList{min-width:0}
+.pcBody{scrollbar-gutter:stable}
+.terminalPanel{gap:14px;min-width:0}
+.terminalPanel h2{font-size:16px;margin:0 0 2px}
+.terminalPanel form,.userOutput{gap:10px}
+.sourceChooser{width:auto;max-width:48%;padding:6px 11px;background:#f8f8f6;font-size:13px}
+.specFields{display:grid;gap:7px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.specFields input,.specFields select,.specFields textarea{font-size:13px;padding:7px 9px}
+.specFields input,.specFields textarea{font-family:Consolas,"Microsoft YaHei UI",monospace}
+.specFields label{display:grid;gap:5px;font-size:12px;min-width:0;color:var(--sub)}
+.commandPath{display:grid;grid-template-columns:minmax(118px,30%) minmax(0,1fr);gap:9px}
+.webSteps{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.webStep{display:grid;align-items:center;grid-template-columns:15px 101px minmax(0,1fr) minmax(0,1fr) 30px;gap:6px;width:100%}
+.webStep>span{font-size:12px;text-align:center;color:var(--soft)}
+.webStep>input:nth-last-child(2):nth-child(3){grid-column:3/5}
+.webStep .icon svg{width:15px;height:15px}
+.acceptanceButton{padding:4px 7px;border:1px solid #ead5c8;font-size:12px;background:white;color:#884f36;white-space:nowrap}
+.acceptanceButton.configured{border-color:#c3dbc9;background:#ecf7ec;color:#2e6a4d}
+.acceptanceButton:hover{box-shadow:0 0 0 2px #caa28818}
+.acceptanceForm p{font-size:13px;color:var(--sub)}
+.proof.stack,.terminalHistory{gap:9px}
+.deliveryProof.stack{gap:10px;background:#f5f7f3;border:1px solid #e3e9e2;padding:12px 14px;border-radius:12px;font-size:13px}
+.proof>div:first-child span{font-size:13px;color:var(--sub);max-width:55%}
+.proof details,.proof pre{font-size:13px}
+.terminalHistory{display:flex;flex-direction:column;min-width:0}
+.historyTitle{justify-content:start;gap:7px;width:100%;font-size:13px;color:var(--ink)}
+.historyTitle b{white-space:nowrap}
+.historyTitle .grow{color:var(--soft);font-size:12px;text-align:left}
+.historyTitle .resultTag{font-size:12px}
+.historyTitle .pass{color:#27764e}
+.historyTitle .fail{color:#b5462b}
+.consoleBox{background:#17282c;color:#dbe8e9;border:1px solid #263c40;border-radius:12px;box-shadow:0 3px 6px #0926290c;font-family:Consolas,"Microsoft YaHei UI",monospace;font-size:12px;overflow:hidden;min-width:0}
+.consoleBox .row{padding:5px 13px;gap:8px}
+.consoleBox>div:first-child{background:#203438;color:#e4f0f1}
+.consoleBox .icon{color:#a4bec1;width:24px;height:24px}
+.consoleBox .icon svg{width:14px;height:14px}
+.consoleBox b{color:#cdcfcc;font-family:"Segoe UI","Microsoft YaHei UI",sans-serif}
+.consoleBox.pass b{color:#97e3be}
+.consoleBox.fail b{color:#ffa88c}
+.consoleBox.running b{color:#b2d4fa}
+.consoleBox pre{margin:0;min-height:55px;max-height:260px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:11px 14px;border:0;border-radius:0;color:inherit;background:transparent;font:inherit;line-height:1.75}
+.consoleBox footer{color:#a1b5b8;font-size:11px}
+.flightList{display:flex;gap:5px;flex-wrap:wrap}
+.flightList button{font-size:11px;padding:5px 8px;color:var(--sub);border:1px solid var(--rule);border-radius:7px}
+.flightList button[aria-pressed=true]{background:#f0f2ee;color:#202a24;border-color:#c8d6ca}
+.flightList button span{width:6px;height:6px;border-radius:50%;background:#999}
+.flightList button.pass span{background:#3e966b}
+.flightList button.fail span{background:#dd6040}
+.flightList button.running span{background:#6891dd}
+.browserText{border:1px solid #dbdfdb;border-radius:12px;overflow:hidden;background:white}
+.browserText>.row{background:#f3f4f1;color:var(--sub);font-size:12px;padding:6px 10px;gap:5px}
+.browserText button{padding:3px 8px;border:1px solid transparent;font-size:12px}
+.browserText button[aria-pressed=true]{background:#fff;border-color:#e1e1dd;color:var(--ink);box-shadow:var(--shadow)}
+.browserBody{min-height:68px;max-height:180px;white-space:pre-line;overflow:auto;line-height:1.8;font-size:13px;padding:12px 16px;overflow-wrap:anywhere}
+.browserBody::first-line{font-size:16px;font-weight:625}
+.browserText .controlNames{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 8px}
+.controlNames span{border-radius:6px;background:#eef6f0;color:#306346;padding:4px 9px;max-width:100%;overflow-wrap:anywhere;font-size:12px}
+.browserText small{padding:4px 14px 9px;font-size:11px}
+@media(max-width:760px){
+  .webStep{grid-template-columns:15px 96px minmax(0,1fr) 26px;gap:4px}
+  .webStep>input:nth-last-child(2):nth-child(3){grid-column:3}
+  .webStep>.icon{grid-column:4;grid-row:1}
+  .webStep>input:nth-child(4){grid-column:2/4;grid-row:2}
+  .budgetBox.row{flex-wrap:wrap;gap:5px}
+  .budgetBox.row>span.grow{flex-basis:100%}
+  .budgetBox .acceptanceButton{margin-right:auto}
+  .pcNav .grow{min-width:0}
+  .historyTitle .one{visibility:hidden}
+  .terminalPanel h2{font-size:14px}
+  .consoleBox .row{padding:6px 8px;gap:5px}
+  .consoleBox footer>span:last-child{display:none}
+}
+@media(max-width:400px){
+  .pcNav .grow,.pcNav .badge{display:none}
+  .pcNav{justify-content:space-between}
+  .commandPath{grid-template-columns:minmax(0,1fr)}
+  .terminalPanel .sourceChooser{max-width:42%}
+}

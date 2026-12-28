@@ -1,0 +1,62 @@
+.startProjects{height:100dvh;overflow:auto;background:#f9f9f7}
+.startHeader{min-height:72px;padding:0 clamp(18px,4vw,62px);border-bottom:1px solid var(--rule);background:white}
+.startHeader b{font-size:21px;font-weight:680;letter-spacing:-.8px}
+.projectStartContent{margin:auto;width:min(680px,100%);padding:52px 24px 96px}
+.projectStartContent h1{font-weight:650;font-size:clamp(26px,4vw,34px);letter-spacing:-.7px;line-height:1.3}
+.projectStartContent p{color:var(--sub);margin-top:10px;font-size:15px}
+.startChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:31px 0 20px}
+.startChoices button{display:grid;grid-template-columns:1fr auto;justify-items:start;align-items:center;text-align:left;background:#fff;
+  color:var(--ink);padding:24px 23px;border-radius:16px;border:1px solid #dfdfda;box-shadow:var(--shadow);gap:6px 12px}
+.startChoices button:hover{border-color:#e5a593;box-shadow:0 5px 16px #7132130b}
+.startChoices button>span{display:grid;place-items:center;background:#fff0e9;color:#d64a25;border-radius:12px;width:44px;height:44px;margin-bottom:17px}
+.startChoices button+button>span{background:#e7f1ec;color:#24745d}
+.startChoices button>strong{font-size:17px;grid-column:1}
+.startChoices button>svg{grid-column:2;grid-row:2;color:#898a84}
+.startChoices button>small{grid-column:1/-1;font-size:13px}
+.startDemo{padding:4px 0;gap:13px;flex-wrap:wrap}
+.startArchive{gap:6px;color:var(--sub);font-size:13px;margin-top:26px;padding:4px 0}
+.startArchive:hover,.projectHead button:hover{color:var(--hot)}
+.navigation .projectHead{margin:21px 9px 7px 11px}
+.projectHead button{min-height:26px;color:var(--sub);padding:2px 3px}
+.projectNav{gap:0;border-radius:9px;padding-right:5px;margin-bottom:3px}
+.projectNav:hover{background:#efefec}
+.projectNav.current{background:#eaeae6}
+.projectNav .nav{width:auto;margin:0;padding-right:5px;min-width:0;background:none}
+.projectNav.current .nav{color:var(--ink);font-weight:610}
+.projectNav .icon{width:26px;height:28px}
+.projectNav .icon:hover{background:#fff}
+.teamMark.example,.teamMark.software{background:#dcebf6;color:#346b93}
+.teamMark.research{background:#d9eee4;color:#2e7656}
+.teamMark.writing{background:#fae6cd;color:#a76021}
+.teamMark.design{background:#fae1e6;color:#a95361}
+.projectList .actions,.projectForm .actions{flex-wrap:wrap}
+.projectList .actions{justify-content:space-between;border-top:1px solid var(--rule);padding-top:16px}
+.projectList select{width:auto;max-width:40%;font-size:13px}
+.projectSearch{position:relative}
+.projectSearch svg{position:absolute;left:11px;top:calc(50% - 8px);color:var(--soft)}
+.projectSearch input{padding-left:34px;font-size:13px}
+.manageRow{margin-top:8px;gap:7px;border-radius:10px;padding:0 6px}
+.manageRow:hover,.activityItem:hover,.helpCommands button:hover{background:var(--hover)}
+.manageRow>button.grow{text-align:left;padding:8px 4px;justify-content:flex-start}
+.manageRow b{font-size:14px;font-weight:580}
+.manageRow .teamMark{height:32px;width:32px}
+.projectMeta{display:grid;gap:9px;padding:13px 15px;background:#f7f7f5;border-radius:11px;font-size:13px}
+.projectActions{border-top:1px solid var(--rule);padding-top:16px;display:grid;gap:11px}
+.projectActions .danger{margin-left:auto}
+.btn.destroy,.btn.destroy:hover:not(:disabled){background:#b4372a;color:white;border-color:transparent}
+.helpCommands button,.activityItem{width:100%;padding:11px;text-align:left}
+.helpCommands kbd{font:12px/21px Consolas,monospace;background:white;border:1px solid #d8d8d6;color:#575854;border-radius:5px;min-width:25px;text-align:center;box-shadow:0 1px 0 #d8d8d6}
+.activityItem+.activityItem{border-top:1px solid var(--rule)}
+.activityItem b{font-weight:580}
+.activityItem .path{display:block;font-size:13px;color:#51534e;padding:4px 0}
+@media(max-width:560px){
+  .projectStartContent{padding:35px 20px}
+  .startChoices{grid-template-columns:1fr;margin-top:23px;gap:12px}
+  .startChoices button{padding:16px}
+  .startChoices button>span{margin-bottom:2px;width:35px;height:35px}
+  .startChoices button>span svg{width:20px}
+  .startHeader{min-height:60px}
+  .startHeader b{font-size:18px}
+  .toolbar>.end{gap:0}
+  .projectForm .btn.small{padding:5px 6px}
+}

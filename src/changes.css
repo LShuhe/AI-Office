@@ -1,0 +1,88 @@
+/* Review shares the project palette. Keep the source pane independently scrollable. */
+.reviewPane.stack{gap:12px;min-width:0}
+.reviewConflict,.reviewPending,.reviewChecks{font-size:12.5px;line-height:1.6}
+.reviewConflict{display:flex;gap:10px;align-items:flex-start;padding:12px;background:#fff0e9;border-radius:10px;color:#9e3e22;overflow-wrap:anywhere}
+.reviewConflict svg{flex:none;margin-top:2px}
+.reviewPending{padding:8px 12px;border-radius:8px;background:#fff7e7;color:#805214}
+.reviewChecks{border:1px solid var(--rule);border-radius:10px}
+.reviewChecks+.reviewPending{margin-top:6px}
+.reviewChecks summary{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:9px 12px;list-style:none}
+.reviewChecks summary strong{font-size:13px}
+.reviewChecks summary svg{margin-left:auto}
+.reviewChecks[open] summary svg{transform:rotate(180deg)}
+.reviewChecks .pass{color:#226a4b}
+.reviewChecks .fail{color:#ad402a}
+.reviewChecks .skip{color:#805214}
+.checkRow{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--rule);padding:9px 12px;overflow-wrap:anywhere}
+.checkRow small{color:#60625e;white-space:pre-wrap;max-height:12vh;overflow:auto}
+.changeSheet{border:1px solid #e3e2de;border-radius:12px;overflow:hidden;min-width:0}
+.changeTabs,.diffBar,.diffPager,.reviewFooter{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.changeTabs{padding:4px 10px 0;border-bottom:1px solid var(--rule);gap:0}
+.changeTabs>button{height:38px;padding:0 12px;border-radius:0;color:var(--sub);font-size:13px;font-weight:520;border-bottom:2px solid transparent}
+.changeTabs>button:hover,.diffBar button:hover{background:var(--hover)}
+.changeTabs>button[aria-pressed=true]{border-color:var(--hot);color:var(--ink);font-weight:630}
+.changeTabs>button:focus-visible{outline-offset:-3px}
+.copySource{margin-bottom:4px}
+.diffBar{padding:5px 12px;gap:12px;font-size:12px;background:#f9f9f6;border-bottom:1px solid var(--rule)}
+.diffBar .text{color:var(--sub)}
+.diffBar button[aria-pressed=true]{color:#ae421e}
+.plusCount,.minusCount{font:600 13px/1.5 Consolas,monospace}
+.plusCount{color:#247149}.minusCount{color:#b03b29}
+.diffHint,.diffEmpty{font:12px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif;padding:10px 12px;color:var(--sub)}
+.reviewPane .source{max-height:46vh;min-height:112px;overflow:auto;scrollbar-gutter:stable;tab-size:4;font:13px/1.7 Consolas,"Microsoft YaHei UI",monospace}
+.reviewPane .source:focus-visible{outline:2px solid var(--hot);outline-offset:-2px}
+.source.reviewText{padding:14px 16px;white-space:pre-wrap;overflow-wrap:anywhere;background:#f7f7f5}
+.changeSheet .reviewText{border-radius:0}
+.source.diffLines{padding:6px 0;background:white;border-radius:0}
+.diffLine{display:grid;grid-template-columns:7ch 7ch 3ch minmax(0,1fr);align-items:stretch;min-height:23px}
+.diffLine .lineNo,.diffLine b{color:#74756f;user-select:none;font-size:12px;text-align:right;padding-right:6px;line-height:23px;font-weight:400}
+.diffLine .lineNo{background:#f7f7f5;border-right:1px solid #ebece7}
+.diffLine b{font-weight:700;font-size:13px;text-align:center;padding:0}
+.diffText{white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:isolate;direction:ltr;min-width:0;padding:0 10px 0 3px}
+.diffEol{margin-left:8px;color:#646661;font-size:11px;user-select:none}
+.diffLine.insert{background:#eff9f1}.diffLine.delete{background:#fff1ec}
+.diffLine.insert .lineNo{background:#dbf1e1;border-color:#d0e6d6}
+.diffLine.delete .lineNo{background:#ffdfd3;border-color:#fad1c4}
+.diffLine.insert b,.diffLine.insert .lineNo{color:#236645}
+.diffLine.delete b,.diffLine.delete .lineNo{color:#9b4029}
+.diffGap{display:flex;width:100%;background:#f5f5f1;color:#62635d;border-radius:0;padding:6px 12px;font-size:12px}
+.diffGap:hover{background:#eaeae5;color:#353731}
+.diffPager{border-top:1px solid var(--rule);justify-content:center;padding:4px;font-size:12px;color:var(--sub)}
+.diffPager input{width:74px;padding:4px 6px;border-radius:6px;font-size:12px}
+.stickyActions.reviewFooter{border-top:1px solid var(--rule);padding:12px 0;font-size:12.5px;bottom:-23px}
+.reviewFooter .grow{min-width:min(100%,180px)}
+/* Local project directory */
+.projectBrowser{container-type:inline-size}
+.folderTrail,.folderTrail>span{display:flex;align-items:center;gap:4px}
+.folderTrail{gap:6px;flex-wrap:wrap}
+.folderTrail>span{min-width:0;max-width:100%}
+.folderTrail svg{flex:none;color:#989a96}
+.folderTrail button{padding:3px;color:var(--sub);font-size:13px;overflow-wrap:anywhere;text-align:left;flex-shrink:1}
+.folderTrail button:hover{color:var(--hot);background:var(--hover)}
+.folderTrail h3{min-width:0;overflow-wrap:anywhere}
+.fileRoute form input{padding:6px 10px;font-size:13px}
+.fileSearch{border:1px solid #e4e4df;border-radius:9px;padding:0 11px;margin:12px 0 6px;color:var(--soft);background:#f9f9f7}
+.fileSearch:focus-within{background:#fff;border-color:#b8b6ad}
+.fileSearch input,.fileSearch input:focus{border:0;background:transparent;box-shadow:none;min-height:36px;padding:7px 0;font-size:13px;color:var(--ink)}
+.fileSearch small{white-space:nowrap}
+.projectBrowser .file>svg:first-child{color:#71766b}
+.projectBrowser .file>svg.lucide-folder{color:#a67331;fill:#f9e7ca}
+.projectBrowser .file>small{flex:none}
+.moreFiles{display:flex;margin:12px auto 0}
+@container (width<410px){
+  .fileRoute.row,.fileRoute form.row{gap:4px}
+  .projectBrowser .file{gap:7px;padding:12px 3px}
+}
+@media(max-width:720px){
+  .stickyActions.reviewFooter{bottom:-16px}
+  .changeTabs{padding:2px 4px 0}
+  .changeTabs>button{padding:0 7px;font-size:12px}
+  .reviewPane .source{font-size:12px;max-height:43dvh}
+  .diffLine{grid-template-columns:6ch 6ch 2ch minmax(0,1fr)}
+  .diffLine .lineNo{font-size:11px;padding-right:3px}
+  .diffBar{gap:7px;padding:6px 8px}
+  .reviewFooter .grow{flex-basis:100%}
+  .reviewFooter{justify-content:flex-end}
+  .diffText{padding-right:5px}
+  .reviewChecks summary{gap:6px}
+}

@@ -1,0 +1,98 @@
+.ao-office {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  container-type: inline-size;
+}
+.ao-office .ao-surface, .ao-office .ao-world {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ao-office .ao-world {
+  display: block;
+  filter: drop-shadow(0 6px 6px rgb(70 45 18 / 12%));
+}
+.ao-office .ao-world[hidden] {
+  display: none;
+}
+.ao-office[data-pan="true"] .ao-surface {
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+}
+.ao-office[data-pan="true"] .ao-surface.ao-dragging {
+  cursor: grabbing;
+}
+.ao-office .ao-nameplate {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 23px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0 6px;
+  gap: 5px;
+  color: #332f29;
+  background: rgb(255 255 255 / 97%);
+  border: 1px solid rgb(74 58 39 / 10%);
+  border-radius: 20px;
+  box-shadow: 0 1px 2px rgb(63 52 25 / 12%), 0 3px 8px rgb(59 49 28 / 12%);
+  font: inherit;
+  font-weight: 600;
+  font-size: 11.5px;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ao-office .ao-nameplate:hover, .ao-office .ao-nameplate[aria-pressed="true"] {
+  border-color: #a27b44;
+  box-shadow: 0 2px 6px rgb(74 46 19 / 21%);
+}
+.ao-office .ao-nameplate:focus-visible {
+  outline: 2px solid #926529;
+  outline-offset: 2px;
+}
+.ao-office .ao-nameplate i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex: none;
+}
+.ao-office .ao-nameplate span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ao-office .ao-nameplate small {
+  flex: none;
+  font-size: 10.5px;
+  line-height: 1;
+  color: #6b6256;
+}
+.ao-office .ao-nameplate[data-status="error"] small {
+  color: #b43f34;
+}
+@container (width < 480px) {
+  .ao-office .ao-nameplate small { display: none; }
+  .ao-office .ao-nameplate {
+    height: 20px;
+    font-size: 10px;
+    padding: 0 4px;
+    gap: 3px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ao-office .ao-nameplate[data-status="running"] i {
+    animation: ao-busy 2s ease-in-out infinite;
+  }
+  @keyframes ao-busy {
+    0%, 100% { box-shadow: 0 0 0 0 rgb(36 168 107 / 30%); }
+    65% { box-shadow: 0 0 0 3px rgb(36 168 107 / 0%); }
+  }
+}

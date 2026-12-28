@@ -1,0 +1,38 @@
+.historyRow{display:flex;align-items:center;min-width:0;gap:4px}
+.historyRow+.historyRow{border-top:1px solid var(--rule)}
+.historyRow .file{min-width:0;flex:1}
+.historyRow .file strong,.historyRow .file small{overflow-wrap:anywhere}
+.taskFilters select{max-width:38%;width:auto;min-width:105px;font-size:13px;flex:none}
+.recordSearch{position:relative;display:flex;align-items:center}
+.recordSearch>svg{position:absolute;left:11px;color:var(--sub);pointer-events:none}
+.recordSearch input{font-size:13px;width:100%;min-width:0;padding:9px 10px 9px 33px}
+.row.taskTools{flex-wrap:wrap;gap:10px 17px}
+.taskTools .text{font-size:13px}
+.taskTools.compactTools{gap:1px;flex:none}
+.recordName{overflow-wrap:anywhere;white-space:pre-line;max-height:24vh;overflow:auto}
+.recordConfirmation{color:var(--sub);font-size:14px;line-height:1.7}
+.recordConfirmation .recordName{color:var(--ink)}
+.btn.removeRecord{background:#b93321;color:#fff;border-color:#b93321}
+.btn.removeRecord:hover:not(:disabled){background:#a02719;color:white}
+.deleteRecord:hover:not(:disabled),.taskTools .icon:last-of-type:hover:not(:disabled):has(.lucide-trash-2){color:#b93321}
+.roster .people{grid-template-columns:minmax(0,1fr)}
+.roster .personLine{gap:1px}
+.roster .personLine .person{flex:1}
+.person .memberProvider{color:#426e69;font-size:11px}
+.personLine .icon{width:27px}
+.personLine .icon svg,.recordTurn .icon svg{width:14px;height:14px}
+.history .turn .recordTurn{gap:7px}
+.chatTools{position:sticky;top:0;z-index:1;padding:10px 0;margin-bottom:15px;background:white;border-bottom:1px solid var(--rule)}
+.chatBody .history{padding-top:8px}
+.privateRecords{width:100%;max-width:824px;margin:0 auto;padding:8px var(--space) 0}
+.privateReader .history{padding:0;max-height:52dvh;overflow:auto;overscroll-behavior:contain}
+.privateReader select{margin-bottom:6px}
+.deskBody .recordSearch input{padding:7px 6px 7px 29px;font-size:12px}
+.deskBody .recordSearch>svg{left:8px}
+.chatTools .text{font-size:12px}
+@container(width<600px){
+  .historyRow{align-items:flex-start;flex-direction:column;gap:0;padding:6px 0}
+  .historyRow .file{padding:8px 3px}
+  .historyRow .compactTools{margin-left:auto}
+  .taskFilters select{padding-inline:7px}
+}

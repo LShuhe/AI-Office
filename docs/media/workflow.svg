@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="226" viewBox="0 0 1200 226" role="img" aria-labelledby="title desc">
+  <title id="title">任务清单搜索功能的协作示例</title>
+  <desc id="desc">Alex 拆分目标，Luna 定义规则，Max 开发页面，Nova 评审，最后由你核对差异并决定是否写入。</desc>
+  <style>
+    text {font-family:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill:#222b2a}
+    .name {font-size:23px; font-weight:700}
+    .job {font-size:22px; font-weight:600}
+    .item {font-size:17px;fill:#59615e}
+    .step {fill:none;stroke:#bb4227;stroke-width:3;opacity:0}
+    @media (prefers-reduced-motion: no-preference) {
+      .step {animation:focus 10s ease-in-out infinite}
+      .s2 {animation-delay:2s} .s3 {animation-delay:4s} .s4 {animation-delay:6s} .s5 {animation-delay:8s}
+    }
+    @keyframes focus {0%,20%,100% {opacity:0} 4%,16% {opacity:1}}
+  </style>
+  <rect width="1200" height="226" rx="25" fill="#faf6ee"/>
+  <g stroke="#ab997d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M231 113h23m-8-8 8 8-8 8m222-8h23m-8-8 8 8-8 8m222-8h23m-8-8 8 8-8 8m222-8h23m-8-8 8 8-8 8"/>
+  </g>
+  <g transform="translate(25 25)">
+    <rect width="198" height="176" rx="16" fill="#fff"/>
+    <rect class="step" width="198" height="176" rx="16"/>
+    <circle cx="32" cy="36" r="9" fill="#e7b76b"/>
+    <text class="name" x="53" y="44">Alex</text>
+    <text class="job" x="23" y="97">拆分目标</text>
+    <text class="item" x="23" y="135">安排执行顺序</text>
+  </g>
+  <g transform="translate(262 25)">
+    <rect width="198" height="176" rx="16" fill="#fff"/>
+    <rect class="step s2" width="198" height="176" rx="16"/>
+    <circle cx="32" cy="36" r="9" fill="#baa9df"/>
+    <text class="name" x="53" y="44">Luna</text>
+    <text class="job" x="23" y="97">定义搜索规则</text>
+    <text class="item" x="23" y="135">交接需求说明</text>
+  </g>
+  <g transform="translate(499 25)">
+    <rect width="198" height="176" rx="16" fill="#fff"/>
+    <rect class="step s3" width="198" height="176" rx="16"/>
+    <circle cx="32" cy="36" r="9" fill="#91b7df"/>
+    <text class="name" x="53" y="44">Max</text>
+    <text class="job" x="23" y="97">实现页面</text>
+    <text class="item" x="23" y="135">提交代码草稿</text>
+  </g>
+  <g transform="translate(736 25)">
+    <rect width="198" height="176" rx="16" fill="#fff"/>
+    <rect class="step s4" width="198" height="176" rx="16"/>
+    <circle cx="32" cy="36" r="9" fill="#76ad95"/>
+    <text class="name" x="53" y="44">Nova</text>
+    <text class="job" x="23" y="97">独立评审</text>
+    <text class="item" x="23" y="135">检查三种边界情况</text>
+  </g>
+  <g transform="translate(973 25)">
+    <rect width="202" height="176" rx="16" fill="#254e45"/>
+    <rect class="step s5" width="202" height="176" rx="16"/>
+    <circle cx="32" cy="36" r="9" fill="#f6be8b"/>
+    <text class="name" x="53" y="44" style="fill:#fff">你</text>
+    <text class="job" x="23" y="97" style="fill:#fff">核对差异</text>
+    <text class="item" x="23" y="135" style="fill:#dbebe2">决定是否写入</text>
+  </g>
+</svg>
